@@ -12,7 +12,7 @@ describe('CVButton', () => {
   it('has correct href attribute', () => {
     render(<CVButton />);
     const link = screen.getByRole('link') as HTMLAnchorElement;
-    expect(link.href).toContain('CV_Dominic_Garcia_26-11-26.pdf');
+    expect(link.href).toContain('CV_Dominic_Garcia_26-11-26-1.pdf');
   });
 
   it('has download attribute', () => {
